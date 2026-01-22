@@ -1,0 +1,72 @@
+/* Container for the grid (used in Characters page) */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Card container */
+.card {
+  background: #1c1c1c;
+  color: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.7);
+}
+
+/* Card image */
+.card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+/* Card content */
+.card .content {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Character name */
+.card .content h3 {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #00ff9d;
+}
+
+/* Character info (status, species, etc.) */
+.card .content p {
+  font-size: 0.95rem;
+  opacity: 0.85;
+  margin: 0;
+}
+
+/* View Details link */
+.card .content a {
+  margin-top: 10px;
+  padding: 8px;
+  border-radius: 8px;
+  background: #00ff9d;
+  color: black;
+  text-align: center;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+
+.card .content a:hover {
+  background: #00e685;
+}
